@@ -1,0 +1,47 @@
+{
+  "format": {
+    "aspect_ratio": "9:16",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "environment": {
+    "preset": "clean_blue_studio",
+    "background": "saturated clean blue studio gradient",
+    "keep_consistent_across_videos": true
+  },
+  "lighting": {
+    "preset": "soft_studio_key_fill_rim",
+    "soft_contact_shadows": true,
+    "ambient_occlusion": true,
+    "bloom": "subtle"
+  },
+  "render": {
+    "engine": "Three.js/WebGL",
+    "codec": "H.264",
+    "pixel_format": "yuv420p",
+    "audio": "AAC"
+  },
+  "captions": {
+    "enabled": true,
+    "font_weight": "bold",
+    "color": "white",
+    "words_per_beat": "1-3",
+    "position": "lower-third-safe-area",
+    "sync_source": "final-audio-word-timings"
+  },
+  "visual_style": {
+    "target": "realistic educational 3D CGI",
+    "macro_closeups": true,
+    "physically_based_materials": true,
+    "subsurface_scattering_for_skin": true,
+    "scientifically_plausible_cutaways": true,
+    "avoid_flat_2d": true,
+    "avoid_plastic_toy_look": true
+  },
+  "continuity": {
+    "reuse_character_assets": true,
+    "reuse_material_presets": true,
+    "reuse_lighting_and_background": true
+  }
+}

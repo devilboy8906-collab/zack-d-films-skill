@@ -1,0 +1,11 @@
+{
+  "provider": "user-selected-or-configured-TTS",
+  "model": "persist-exact-model-id",
+  "voice_id": "am_michael",
+  "language": "en-US",
+  "speed": 1.0,
+  "pitch": "provider-default",
+  "stability": "provider-default",
+  "lock_voice_across_all_videos": true,
+  "fallback_policy": "never-switch-silently; ask-user-or-stop"
+}
